@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "217248206477",
+    "project_id": "inventory-app-kent",
+    "storage_bucket": "inventory-app-kent.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217248206477:android:fcd4cd6dc46ea0265c5cc4",
+        "android_client_info": {
+          "package_name": "com.example.act15"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEUrqagD-EpcUx8dXZFiz2D-dT03iw8VE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
